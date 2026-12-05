@@ -2,7 +2,7 @@
  
 A modern, fully responsive landing page for a fictional banking and personal-finance app, built with **HTML** and **Tailwind CSS** and a little vanilla JavaScript. The project focuses on custom Tailwind theming, reusable component classes, and interactive UI details.
  
-**[🚀 Live Demo]([https://ahmedmido-24.github.io/tailwind-Css-Design_2/)**
+**[🚀 Live Demo]( https://ahmed-elrefaeia.github.io/tailwind-Css-Design_2/)**
  
 <img width="1349" height="678" alt="LightCode landing page screenshot" src="https://github.com/user-attachments/assets/f59506fb-e1d5-478f-9320-a5f364ee08b1" />
  
